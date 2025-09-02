@@ -1,0 +1,11 @@
+id,university_id,name,level,language,tuition_estimate,application_deadline,apply_url,conditional_flag,conditional_details,min_language_requirements,min_gpa,evidence_url,confidence_score
+prog-1,uni-1,MSc Computer Vision,MSc,English,0-3000 EUR,2025-12-01,https://example.edu/apply,true,"Pre-sessional language; 1-term",{"IELTS":6.0},13.0,https://example.edu/programs/cv-ms,0.78
+prog-2,uni-2,MEng AI Systems,MEng,English,18000 CAD,2025-11-15,https://example.ca/apply,true,"Pathway via language center",{"TOEFL":70},12.5,https://example.ca/ai,0.71
+prog-3,uni-3,MS Data Science,MSc,English,15000 EUR,2025-12-31,https://example.fi/apply,false,,{"IELTS":6.5},14.0,https://example.fi/ds,0.63
+prog-4,uni-4,MSc Software Engineering,MSc,English,12000 EUR,2025-12-10,https://example.se/apply,false,,{"IELTS":6.0},13.5,https://example.se/se,0.66
+prog-5,uni-5,Graduate Diploma in CS,GradDip,English,10000 USD,2025-10-30,https://example.us/gdcs,true,"Conditional admit; bridge courses",{"Duolingo":95},12.0,https://example.us/gdcs,0.7
+prog-6,uni-6,MS Information Systems,MS,English,16000 USD,2025-11-20,https://example.us/is,false,,{"IELTS":6.0},13.0,https://example.us/is,0.65
+prog-7,uni-7,Master of Analytics,MSc,English,20000 AUD,2025-12-15,https://example.au/analytics,false,,{"IELTS":6.5},14.5,https://example.au/analytics,0.62
+prog-8,uni-8,Master of Data Engineering,MSc,English,0 EUR,2025-12-05,https://example.de/mde,true,"Studienkolleg/Language pathway",{"DSH":2},12.5,https://example.de/mde,0.69
+prog-9,uni-9,MSc Robotics,MSc,English,18000 GBP,2025-10-15,https://example.uk/robotics,false,,{"IELTS":6.5},14.0,https://example.uk/robotics,0.64
+prog-10,uni-10,Pre-Master's in Engineering,PreMasters,English,8000 GBP,2025-09-30,https://example.uk/premasters,true,"Guaranteed progression on completion",{"IELTS":5.5},11.5,https://example.uk/premasters,0.75
